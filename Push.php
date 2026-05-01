@@ -419,7 +419,7 @@ class Push {
 			return;
 		}
 
-		$pushRelayUrl = 'http://localhost:3000/push';
+		$pushRelayUrl = 'http://10.52.224.150:3002/push';
 		$client = $this->clientService->newClient();
 
 		foreach ($pushNotifications as $proxyServer => $notifications) {
